@@ -1,20 +1,20 @@
 {
-  "name": "paper_docx",
-  "package": "paper-docx",
-  "version": "1.0.0",
-  "title": "مكتبة paper_docx — مكتبة docx للغة APL للغة APL",
-  "description": "مكتبة docx للغة APL. كلمات عربية للغة APL تلف حزمة docx.",
-  "entry": "paper_docx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "paper-docx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "paper_docx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-paper_docx"
+ "name": "paper_docx",
+ "package": "paper-docx",
+ "version": "1.0.0",
+ "title": "مكتبة paper_docx للغة APL",
+ "description": "مكتبة docx للغة APL. كلمات عربية للغة APL تلف حزمة docx.",
+ "entry": "paper_docx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "paper-docx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "paper_docx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-paper_docx"
 }
